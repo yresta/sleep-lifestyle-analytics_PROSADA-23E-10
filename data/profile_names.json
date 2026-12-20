@@ -1,0 +1,23 @@
+{
+ "kproto": {
+  "0": "Tidur Kurang & Performa Rendah (work_hours_that_day tinggi)",
+  "1": "Tidur Sedang & Performa Moderat (work_hours_that_day tinggi)",
+  "2": "Tidur Baik & Performa Tinggi (work_hours_that_day rendah)"
+ },
+ "fcm": {
+  "0": "Tidur Kurang & Performa Rendah (work_hours_that_day tinggi)",
+  "1": "Tidur Sedang & Performa Moderat (work_hours_that_day tinggi)",
+  "2": "Tidur Baik & Performa Tinggi (work_hours_that_day rendah)"
+ },
+ "gmm": {
+  "0": "Tidur Kurang & Performa Rendah (work_hours_that_day tinggi)",
+  "1": "Tidur Sedang & Performa Tinggi (alcohol_units_before_bed rendah)",
+  "2": "Tidur Baik & Performa Tinggi (work_hours_that_day rendah)"
+ },
+ "hdbscan": {
+  "-1": "Noise / Zona transisi (tidak masuk cluster padat)",
+  "0": "Tidur Sedang & Performa Moderat",
+  "1": "Tidur Baik & Performa Tinggi (ciri khas: sleep_duration_hrs tinggi)",
+  "2": "Tidur Baik & Performa Tinggi (ciri khas: stress_score rendah)"
+ }
+}
